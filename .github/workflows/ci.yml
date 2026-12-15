@@ -12,7 +12,7 @@ permissions:
 
 env:
   # Pinned deliberately; bump in one place when you want a newer analyzer or test runner.
-  PESTER_VERSION: 6.1.0
+  PESTER_VERSION: 6.3.0
   PSSCRIPTANALYZER_VERSION: 1.25.0
 
 jobs:
@@ -25,8 +25,8 @@ jobs:
         os: [windows-latest, ubuntu-latest, macos-latest]
 
     steps:
-      # actions/checkout@v5
-      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+      # actions/checkout@v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
 
       - name: Install analysis and test dependencies
         shell: pwsh

@@ -25,7 +25,7 @@ permissions:
   contents: read
 
 env:
-  PESTER_VERSION: 6.1.0
+  PESTER_VERSION: 6.3.0
   PSSCRIPTANALYZER_VERSION: 1.25.0
 
 jobs:
@@ -34,8 +34,8 @@ jobs:
     environment: psgallery   # optional: add a required reviewer here for a manual gate
 
     steps:
-      # actions/checkout@v5
-      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+      # actions/checkout@v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
 
       - name: Install dependencies
         shell: pwsh
